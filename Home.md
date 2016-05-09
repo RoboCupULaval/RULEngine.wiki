@@ -31,6 +31,7 @@ RULEngine est le framework produit par l'équipe I.A. de Robocup ULaval servant 
 # Strategy
 
 # Util
+Ce subpackage regroupe plusieurs classes et fonctions utilitaires permettant de gérer la géométrie des éléments du terrain.
 
 ### Area
 
@@ -38,8 +39,27 @@ RULEngine est le framework produit par l'équipe I.A. de Robocup ULaval servant 
 
 ### Geometry
 
-### Pose
-
 ### Position
+Cette classe représente une position sur le terrain comme un point dans un système de coordonnées cartésiennes tridimensionnelles. L'origine de ce système de coordonnées, c'est-à-dire la position (0,0,0), est située au centre du terrain. Ses attributs sont : 
+* self.x
+* self.y
+* self.z
+
+La classe position surdéfini les opérateurs suivants : 
+* +
+* -
+* *
+* /
+* ==
+* !=
+
+La classe position possède également une méthode \__repr__ retournant sa représentation sous la forme d'une chaîne de caractères.
+
+### Pose
+Cette classe est un conteneur d'une position et d'une orientation. L'orientation correspond à un angle en radian. Ses attributs sont : 
+* self.position : un objet position
+* self.orientation : un int ou un float correspondant à l'anlge d'orientation, en radian
+
+La classe pose possède également une méthode \__repr__ retournant sa représentation sous la forme d'une chaîne de caractères.
 
 ### Vector
