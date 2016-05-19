@@ -1,6 +1,7 @@
 RULEngine est le framework produit par l'équipe I.A. de Robocup ULaval servant de base à la création de stratégies pour l'intelligence artificielle des robots. RULEngine permet de modéliser les différentes composantes d'une partie, soit le terrain, la balle, les robots des deux équipes ainsi que l'arbitre  et permet de simuler leur comportement. Il offre l'interface pour envoyer divers commandes aux robots et pour le système de vision numérique. Finalement, le framework contient une multitude de fonctions utilitaires pour faire du calcul géométrique.
 
 # Command
+Le fichier Command.py contient une série de classes implémentant les différentes commandes qu'il est possible d'envoyer à un robot. Chaque commande est un foncteur qu'on appelle, puis qu'on passe à la fonction _send_command() de la classe Strategy. 
 
 ### MoveTo
 
